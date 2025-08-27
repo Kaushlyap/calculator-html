@@ -1,0 +1,19 @@
+body {
+    font-family : sans-serif;
+    background : #893d3d;
+    text-align:center;
+    margin-top: 10%;
+}
+.container {
+    text-align: center;
+    background: rgb(169, 135, 119);
+    padding :20px;
+    border-radius: 30px;
+    display : inline-block;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+    transition: box-shadow 0.3s ease;  
+}
+
+input{
+    margin : 20px;
+}

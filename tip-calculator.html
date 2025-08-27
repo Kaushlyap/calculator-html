@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container" style="border-style: groove; box-shadow: #1a1111;" > 
+         <h1 style="color: #893d3d;"> Tip Calculator </h1>
+         <label> <b>Bill Amount : </b><input type="number" id="bill" style="border-style: double; border-color: black;"/> </label>
+         <br>
+         <br>
+         <label> <b>Tip% : </b><input type="number" id="tip" style="margin-left:20% ; border-style: double; border-color: black;"/> </label>
+         <br> 
+         <br>
+         <button onclick="calculateTip()" style="border-style: double; border-color: black;"><b>Calculate</b></button>
+         <br>
+         <br>
+        <p id="result"></p>
+    </div>
+    <script src="script.js" ></script>
+</body>
+</html>
